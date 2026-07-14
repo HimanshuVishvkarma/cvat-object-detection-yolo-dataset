@@ -1,0 +1,10 @@
+data/obj_train_data/images (10).jfif
+data/obj_train_data/images (14).jfif
+data/obj_train_data/images (16).jfif
+data/obj_train_data/images (17).jfif
+data/obj_train_data/images (19).jfif
+data/obj_train_data/images (2).jfif
+data/obj_train_data/images (20).jfif
+data/obj_train_data/images (21).jfif
+data/obj_train_data/images (6).jfif
+data/obj_train_data/images (8).jfif
